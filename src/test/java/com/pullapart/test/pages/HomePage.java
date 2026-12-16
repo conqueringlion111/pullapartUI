@@ -1,7 +1,7 @@
-package com.pullapart.pages;
+package com.pullapart.test.pages;
 
-import com.pullapart.locators.HomePageLocators;
-import com.pullapart.utils.SeleniumMethods;
+import com.pullapart.test.locators.HomePageLocators;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
 public class HomePage extends PageBase {
@@ -15,8 +15,8 @@ public class HomePage extends PageBase {
         return new HomePage(driver);
     }
 
-    public HomePage fillInSearchField(String search) throws InterruptedException {
-        sel.selSendKeysBy(HomePageLocators.SELECT_LOCATION_INPUT_FIELD_XPATH, search);
+    public HomePage fillInSearchField(By locator, String search) throws InterruptedException {
+        sel.selSendKeysBy(locator, search);
         return new HomePage(driver);
     }
 
@@ -32,7 +32,7 @@ public class HomePage extends PageBase {
     }
 
     public HomePage clickOnSelectModel() {
-        sel.selClickBy(HomePageLocators.SELECT_MODEL_XPATH);
+        sel.selClickBy(HomePageLocators.SELECT_MODELS_INPUT_FIELD_XPATH);
         return new HomePage(driver);
     }
 

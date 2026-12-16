@@ -1,7 +1,6 @@
-package com.pullapart.pages;
+package com.pullapart.test.pages;
 
-import com.pullapart.locators.VIPClubPageLocators;
-import com.pullapart.utils.SeleniumMethods;
+import com.pullapart.test.locators.VIPClubPageLocators;
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 

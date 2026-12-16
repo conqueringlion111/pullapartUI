@@ -1,4 +1,4 @@
-package com.pullapart.locators;
+package com.pullapart.test.locators;
 
 import org.openqa.selenium.By;
 

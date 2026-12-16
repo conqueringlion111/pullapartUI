@@ -1,7 +1,6 @@
-package com.pullapart.utils;
+package com.pullapart.test.utils;
 
-import com.pullapart.helper.Waits;
-import com.pullapart.pages.PageBase;
+import com.pullapart.test.helper.Waits;
 import org.openqa.selenium.*;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;

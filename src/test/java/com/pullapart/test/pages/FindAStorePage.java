@@ -1,4 +1,4 @@
-package com.pullapart.pages;
+package com.pullapart.test.pages;
 
 import org.openqa.selenium.WebDriver;
 

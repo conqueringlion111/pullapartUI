@@ -1,8 +1,8 @@
 package com.pullapart.test;
 
-import com.pullapart.pages.HomePage;
-import com.pullapart.utils.JsonReader;
-import com.pullapart.utils.WebDriverSetUp;
+import com.pullapart.test.pages.HomePage;
+import com.pullapart.test.utils.JsonReader;
+import com.pullapart.test.utils.WebDriverSetUp;
 import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
@@ -68,7 +68,7 @@ public class TestBase {
     @DataProvider(name = "dataProvider")
     public Object[][] passData(Method method) throws Exception {
         String className = this.getClass().getSimpleName();
-        String filePath = "src/main/java/com/pullapart/dataprovider/" + className + ".json";
+        String filePath = "src/test/java/com/pullapart/test/dataprovider/" + className + ".json";
         return JsonReader.getData(filePath, method);
     }
 
