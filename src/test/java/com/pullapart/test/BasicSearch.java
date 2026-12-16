@@ -1,5 +1,6 @@
 package com.pullapart.test;
 
+import com.pullapart.test.locators.HomePageLocators;
 import org.testng.annotations.Test;
 
 public class BasicSearch extends TestBase {
@@ -10,13 +11,13 @@ public class BasicSearch extends TestBase {
         String make = "INFINITI";
         String model = "Q45";
         homepage.clickOnSelectLocation()
-                .fillInSearchField(location)
+                .fillInSearchField(HomePageLocators.SELECT_LOCATION_INPUT_FIELD_XPATH, location)
                 .selectSearchResult(location)
                 .clickOnSelectMake()
-                .fillInSearchField(make)
+                .fillInSearchField(HomePageLocators.SELECT_MAKE_INPUT_FIELD_XPATH, make)
                 .selectSearchResult(make)
                 .clickOnSelectModel()
-                .fillInSearchField(model)
+                .fillInSearchField(HomePageLocators.SEARCH_FOR_MODEL_INPUT_FIELD_XPATH, model)
                 .selectSearchResult(model)
                 .clickOnSearchButton()
                 .verifySearchSuccessful(make, model);
@@ -26,13 +27,13 @@ public class BasicSearch extends TestBase {
             "in via testNG data provider")
     public void performBasicSearchInGeorgiaWithDataProvider(String location, String make, String model) throws InterruptedException {
         homepage.clickOnSelectLocation()
-                .fillInSearchField(location)
+                .fillInSearchField(HomePageLocators.SELECT_LOCATION_INPUT_FIELD_XPATH, location)
                 .selectSearchResult(location)
                 .clickOnSelectMake()
-                .fillInSearchField(make)
+                .fillInSearchField(HomePageLocators.SELECT_MAKE_INPUT_FIELD_XPATH, make)
                 .selectSearchResult(make)
                 .clickOnSelectModel()
-                .fillInSearchField(model)
+                .fillInSearchField(HomePageLocators.SEARCH_FOR_MODEL_INPUT_FIELD_XPATH, model)
                 .selectSearchResult(model)
                 .clickOnSearchButton()
                 .verifySearchSuccessful(make, model);

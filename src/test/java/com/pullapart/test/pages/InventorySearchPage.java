@@ -1,7 +1,6 @@
-package com.pullapart.pages;
+package com.pullapart.test.pages;
 
-import com.pullapart.locators.InventorySearchPageLocators;
-import com.pullapart.utils.SeleniumMethods;
+import com.pullapart.test.locators.InventorySearchPageLocators;
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 
@@ -18,6 +17,7 @@ public class InventorySearchPage extends PageBase {
 
     public InventorySearchPage verifySearchSuccessful(String make, String model) {
         //see if search failed
+        sel.isVisible(InventorySearchPageLocators.SEARCH_RESULT_ROLES_XPATH);
         boolean searchFalse = sel.isPresent(InventorySearchPageLocators.SORRY_WE_COULDNT_FIND);
 
         if(searchFalse) {

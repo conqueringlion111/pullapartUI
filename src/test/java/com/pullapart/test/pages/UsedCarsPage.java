@@ -1,6 +1,6 @@
-package com.pullapart.pages;
+package com.pullapart.test.pages;
 
-import com.pullapart.locators.UsedCarsPageLocators;
+import com.pullapart.test.locators.UsedCarsPageLocators;
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 

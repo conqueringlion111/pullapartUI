@@ -1,4 +1,4 @@
-package com.pullapart.utils;
+package com.pullapart.test.utils;
 
 import com.google.gson.*;
 
@@ -6,8 +6,6 @@ import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.lang.reflect.Method;
 import java.lang.reflect.Parameter;
-import java.util.Map;
-import java.util.Set;
 
 public class JsonReader {
 

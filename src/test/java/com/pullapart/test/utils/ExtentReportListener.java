@@ -1,4 +1,4 @@
-package com.pullapart.utils;
+package com.pullapart.test.utils;
 
 import org.testng.*;
 

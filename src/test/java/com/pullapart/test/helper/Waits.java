@@ -1,6 +1,5 @@
-package com.pullapart.helper;
+package com.pullapart.test.helper;
 
-import com.pullapart.pages.PageBase;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -12,7 +11,7 @@ import java.time.Duration;
 public class Waits {
 
     private final WebDriver driver;
-    private final Duration maxWait = Duration.ofSeconds(4);
+    private final Duration maxWait = Duration.ofSeconds(6);
 
     public Waits(WebDriver driver) {
         this.driver = driver;

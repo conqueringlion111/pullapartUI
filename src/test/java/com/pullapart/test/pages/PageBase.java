@@ -1,8 +1,8 @@
-package com.pullapart.pages;
+package com.pullapart.test.pages;
 
-import com.pullapart.helper.Waits;
-import com.pullapart.locators.CommonLocators;
-import com.pullapart.utils.SeleniumMethods;
+import com.pullapart.test.helper.Waits;
+import com.pullapart.test.locators.CommonLocators;
+import com.pullapart.test.utils.SeleniumMethods;
 import org.openqa.selenium.WebDriver;
 
 public class PageBase {

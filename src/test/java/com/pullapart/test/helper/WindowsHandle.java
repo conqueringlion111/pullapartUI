@@ -1,6 +1,6 @@
-package com.pullapart.helper;
+package com.pullapart.test.helper;
 
-import com.pullapart.pages.PageBase;
+import com.pullapart.test.pages.PageBase;
 import org.openqa.selenium.WebDriver;
 
 import java.util.Iterator;
